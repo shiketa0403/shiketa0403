@@ -19,7 +19,9 @@ yahoo_cv_*.tsv
 a8_yahoo_import*.tsv
 a8_yahoo_import*.csv
 dmm_yahoo_import*.tsv
+dmm_yahoo_import*.csv
 rentracks_yahoo_import*.tsv
+rentracks_yahoo_import*.csv
 google_offline_import*.csv
 gads_*import*.csv
 unext_yahoo_import*.tsv
